@@ -1,0 +1,24 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		A00000000000000000000001 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2720;}; buildConfigurationList = A00000000000000000000010; developmentRegion = vi; hasScannedForEncodings = 0; knownRegions = (vi, en, "zh-Hans", Base); mainGroup = A00000000000000000000002; preferredProjectObjectVersion = 77; productRefGroup = A00000000000000000000003; projectDirPath = ""; projectRoot = ""; targets = (A00000000000000000000005);};
+		A00000000000000000000002 = {isa = PBXGroup; children = (A00000000000000000000004, A00000000000000000000003); sourceTree = "<group>";};
+		A00000000000000000000003 = {isa = PBXGroup; children = (A00000000000000000000006); name = Products; sourceTree = "<group>";};
+		A00000000000000000000004 = {isa = PBXFileSystemSynchronizedRootGroup; path = Noi; sourceTree = "<group>";};
+		A00000000000000000000005 = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000020; buildPhases = (A00000000000000000000007, A00000000000000000000008, A00000000000000000000009); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A00000000000000000000004); name = Noi; productName = Noi; productReference = A00000000000000000000006; productType = "com.apple.product-type.application";};
+		A00000000000000000000006 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Noi.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		A00000000000000000000007 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000008 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000009 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A00000000000000000000010 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000011, A00000000000000000000012); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A00000000000000000000011 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = macosx; SWIFT_EMIT_LOC_STRINGS = YES; LOCALIZATION_PREFERS_STRING_CATALOGS = YES; ALWAYS_SEARCH_USER_PATHS = NO; MACOSX_DEPLOYMENT_TARGET = 26.0; ARCHS = arm64; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; DEBUG_INFORMATION_FORMAT = dwarf; ONLY_ACTIVE_ARCH = YES; ENABLE_TESTABILITY = YES;}; name = Debug;};
+		A00000000000000000000012 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = macosx; SWIFT_EMIT_LOC_STRINGS = YES; LOCALIZATION_PREFERS_STRING_CATALOGS = YES; ALWAYS_SEARCH_USER_PATHS = NO; MACOSX_DEPLOYMENT_TARGET = 26.0; ARCHS = arm64; SWIFT_VERSION = 5.0; SWIFT_COMPILATION_MODE = wholemodule; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";}; name = Release;};
+		A00000000000000000000020 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000021, A00000000000000000000022); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A00000000000000000000021 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = Noi; PRODUCT_BUNDLE_IDENTIFIER = com.thoaint.noi; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "Developer ID Application"; DEVELOPMENT_TEAM = S3T2256T3B; CODE_SIGN_ENTITLEMENTS = Noi.entitlements; ENABLE_HARDENED_RUNTIME = YES; ENABLE_APP_SANDBOX = NO; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_LSUIElement = YES; INFOPLIST_KEY_NSMicrophoneUsageDescription = "Noi nghe giọng nói để chuyển thành chữ, ngay trên máy của bạn."; LIBRARY_SEARCH_PATHS = "$(SRCROOT)/Vendor/tinyasr"; SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Vendor/tinyasr";}; name = Debug;};
+		A00000000000000000000022 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = Noi; PRODUCT_BUNDLE_IDENTIFIER = com.thoaint.noi; MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "Developer ID Application"; DEVELOPMENT_TEAM = S3T2256T3B; CODE_SIGN_ENTITLEMENTS = Noi.entitlements; ENABLE_HARDENED_RUNTIME = YES; ENABLE_APP_SANDBOX = NO; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_LSUIElement = YES; INFOPLIST_KEY_NSMicrophoneUsageDescription = "Noi nghe giọng nói để chuyển thành chữ, ngay trên máy của bạn."; LIBRARY_SEARCH_PATHS = "$(SRCROOT)/Vendor/tinyasr"; SWIFT_INCLUDE_PATHS = "$(SRCROOT)/Vendor/tinyasr";}; name = Release;};
+	};
+	rootObject = A00000000000000000000001;
+}

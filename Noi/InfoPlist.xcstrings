@@ -1,0 +1,29 @@
+{
+  "sourceLanguage": "vi",
+  "strings": {
+    "NSMicrophoneUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noi nghe giọng nói để chuyển thành chữ, ngay trên máy của bạn."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noi listens to your speech to turn it into text, right on your Mac."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noi 会聆听你的语音并在本机转换为文字。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
